@@ -1,0 +1,6 @@
+{
+  "name": "B ROCKS Connect",
+  "description": "B ROCKS Connect: Enterprise Event Management Platform. Connecting People. Creating Experiences. Real-time scheduling, attendee rosters, role-based dashboards, and automated coordination workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

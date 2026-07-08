@@ -1,0 +1,76 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile with role-based access control roles",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "staff", "academy", "participant"] },
+        "status": { "type": "string", "enum": ["approved", "pending"] },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["uid", "name", "email", "role"]
+    },
+    "Registration": {
+      "title": "Registration",
+      "description": "Championship event registration records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "eventId": { "type": "string" },
+        "eventName": { "type": "string" },
+        "participantName": { "type": "string" },
+        "participantEmail": { "type": "string" },
+        "status": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "eventId", "participantEmail"]
+    },
+    "Event": {
+      "title": "Event",
+      "description": "Seeded championship categories and events",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    },
+    "Incident": {
+      "title": "Incident",
+      "description": "Support tickets and incident reports logged by staff or users",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "description": { "type": "string" },
+        "status": { "type": "string", "enum": ["open", "resolved"] },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "description"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "/registrations/{registrationId}": {
+      "schema": "Registration",
+      "description": "Event registrations"
+    },
+    "/events/{eventId}": {
+      "schema": "Event",
+      "description": "Championship events"
+    },
+    "/incidents/{incidentId}": {
+      "schema": "Incident",
+      "description": "Incidents and help tickets"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand color definitions matching specifications */
+  --color-brand-primary: #F57C00;
+  --color-brand-secondary: #FFC107;
+  --color-brand-bg: #FFF8F1;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-text: #212121;
+}
+
+/* Base style resets and customizations */
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Elegant scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 124, 0, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 124, 0, 0.4);
+}
+
+/* Ambient glow utilities */
+.glow-primary {
+  box-shadow: 0 4px 20px -2px rgba(245, 124, 0, 0.2);
+}
+.glow-secondary {
+  box-shadow: 0 4px 20px -2px rgba(255, 193, 7, 0.3);
+}
+
+/* Dark Mode blanket overrides to ensure beautiful styling across components */
+html.dark, body.dark {
+  background-color: #0b0f19 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .bg-white {
+  background-color: #121826 !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .text-gray-900 {
+  color: #f8fafc !important;
+}
+
+.dark .text-gray-800 {
+  color: #e2e8f0 !important;
+}
+
+.dark .text-gray-700 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-gray-600 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-gray-500 {
+  color: #64748b !important;
+}
+
+.dark .text-gray-400 {
+  color: #64748b !important;
+}
+
+.dark .border-gray-50, .dark .border-gray-100 {
+  border-color: #1e293b !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #334155 !important;
+}
+
+.dark .border-orange-100 {
+  border-color: #3f2c1c !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #0c0f17 !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-orange-50 {
+  background-color: #271a0c !important;
+}
+
+.dark .hover\:bg-gray-50:hover {
+  background-color: #1e293b !important;
+}
+
+.dark header {
+  background-color: #121826 !important;
+  border-color: #1e293b !important;
+}
+
+.dark footer {
+  background-color: #0b0f19 !important;
+  border-color: #1e293b !important;
+}
+
+.dark input, .dark select, .dark textarea {
+  background-color: #1a2233 !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+.dark .shadow-xs, .dark .shadow-sm, .dark .shadow-md {
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.4) !important;
+}
+
